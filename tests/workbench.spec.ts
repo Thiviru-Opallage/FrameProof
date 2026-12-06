@@ -21,10 +21,13 @@ test("workbench desktop and mobile captures", async ({ page }) => {
   fs.mkdirSync(output, { recursive: true });
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/");
+  await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path: path.join(output, "overview-desktop.png"), animations: "disabled" });
   await page.goto("/tasks/filter-panel/review");
+  await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path: path.join(output, "review-desktop.png"), animations: "disabled" });
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
+  await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path: path.join(output, "overview-mobile.png"), animations: "disabled" });
 });
