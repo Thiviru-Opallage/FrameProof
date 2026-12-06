@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-06T16:24:23.172Z",
+  "runs": [
+    {
+      "taskId": "filter-panel",
+      "fixtureId": "filter-panel-reference-v1",
+      "candidate": "reference",
+      "gitCommit": "b716d0b",
+      "browser": "Chromium",
+      "viewports": [
+        {
+          "name": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "name": "mobile",
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "results": [
+        {
+          "criterionId": "filter-mobile-drawer",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "filter-keyboard-apply",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "filter-focus-return",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "filter-visual",
+          "status": "manual",
+          "evidence": "Review the desktop and mobile captures",
+          "screenshot": "/artifacts/v1/screenshots/filter-panel-reference-desktop.png"
+        }
+      ]
+    },
+    {
+      "taskId": "filter-panel",
+      "fixtureId": "filter-panel-candidate-v1",
+      "candidate": "candidate",
+      "gitCommit": "b716d0b",
+      "browser": "Chromium",
+      "viewports": [
+        {
+          "name": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "name": "mobile",
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "results": [
+        {
+          "criterionId": "filter-mobile-drawer",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "filter-keyboard-apply",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "filter-focus-return",
+          "status": "fail",
+          "evidence": "Closing the drawer did not restore focus to the Filters trigger"
+        },
+        {
+          "criterionId": "filter-visual",
+          "status": "manual",
+          "evidence": "Review the desktop and mobile captures",
+          "screenshot": "/artifacts/v1/screenshots/filter-panel-candidate-desktop.png"
+        }
+      ]
+    },
+    {
+      "taskId": "accessible-modal",
+      "fixtureId": "accessible-modal-reference-v1",
+      "candidate": "reference",
+      "gitCommit": "b716d0b",
+      "browser": "Chromium",
+      "viewports": [
+        {
+          "name": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "name": "mobile",
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "results": [
+        {
+          "criterionId": "modal-dialog-role",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "modal-escape",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "modal-focus-return",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "modal-visual",
+          "status": "manual",
+          "evidence": "Review the desktop and mobile captures",
+          "screenshot": "/artifacts/v1/screenshots/accessible-modal-reference-desktop.png"
+        }
+      ]
+    },
+    {
+      "taskId": "accessible-modal",
+      "fixtureId": "accessible-modal-candidate-v1",
+      "candidate": "candidate",
+      "gitCommit": "b716d0b",
+      "browser": "Chromium",
+      "viewports": [
+        {
+          "name": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "name": "mobile",
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "results": [
+        {
+          "criterionId": "modal-dialog-role",
+          "status": "fail",
+          "evidence": "The dialog has no accessible name, so assistive technology cannot identify it"
+        },
+        {
+          "criterionId": "modal-escape",
+          "status": "fail",
+          "evidence": "Escape did not close the dialog"
+        },
+        {
+          "criterionId": "modal-focus-return",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "modal-visual",
+          "status": "manual",
+          "evidence": "Review the desktop and mobile captures",
+          "screenshot": "/artifacts/v1/screenshots/accessible-modal-candidate-desktop.png"
+        }
+      ]
+    },
+    {
+      "taskId": "svg-canvas",
+      "fixtureId": "svg-canvas-reference-v1",
+      "candidate": "reference",
+      "gitCommit": "b716d0b",
+      "browser": "Chromium",
+      "viewports": [
+        {
+          "name": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "name": "mobile",
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "results": [
+        {
+          "criterionId": "svg-select",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "svg-keyboard-move",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "svg-pointer-move",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "svg-visual",
+          "status": "manual",
+          "evidence": "Review the desktop and mobile captures",
+          "screenshot": "/artifacts/v1/screenshots/svg-canvas-reference-desktop.png"
+        }
+      ]
+    },
+    {
+      "taskId": "svg-canvas",
+      "fixtureId": "svg-canvas-candidate-v1",
+      "candidate": "candidate",
+      "gitCommit": "b716d0b",
+      "browser": "Chromium",
+      "viewports": [
+        {
+          "name": "desktop",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "name": "mobile",
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "results": [
+        {
+          "criterionId": "svg-select",
+          "status": "pass",
+          "evidence": "Behavior verified in Chromium"
+        },
+        {
+          "criterionId": "svg-keyboard-move",
+          "status": "fail",
+          "evidence": "ArrowRight did not change the selected shape's position"
+        },
+        {
+          "criterionId": "svg-pointer-move",
+          "status": "fail",
+          "evidence": "Pointer dragging did not change the shape's position"
+        },
+        {
+          "criterionId": "svg-visual",
+          "status": "manual",
+          "evidence": "Review the desktop and mobile captures",
+          "screenshot": "/artifacts/v1/screenshots/svg-canvas-candidate-desktop.png"
+        }
+      ]
+    }
+  ]
+}
