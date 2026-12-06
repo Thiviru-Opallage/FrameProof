@@ -19,3 +19,4 @@
 
 .logo,h1,h2,h3,.catalog-count,.collection-meta strong,.draft-thumbnail{font-family:Manrope,"DM Sans",sans-serif}
 .hero-graphic::before,.hero-graphic::after{display:none}.proof-sheet{position:absolute;right:30px;top:18px;width:176px;height:114px;background:#f2f5ec;border-radius:10px;padding:13px 15px;color:#244332;transform:rotate(6deg);box-shadow:0 14px 30px rgba(9,31,16,.17)}.proof-sheet.candidate{right:-5px;top:94px;background:#e0e8dd;transform:rotate(-6deg)}.proof-sheet small,.proof-sheet strong,.proof-detail{display:block}.proof-sheet small{font-size:11px;color:#5c7462}.proof-sheet strong{font:500 32px Manrope,sans-serif;line-height:1.2;margin-top:6px}.proof-sheet strong span{font-size:15px;color:#819887}.proof-detail{font-size:11px;color:#5b7563}.proof-sheet.candidate .proof-detail{color:#a25546}@media(max-width:700px){.hero-graphic{display:none}}
+.filter-drawer.instant-entry,.confirm-modal.instant-entry{animation:none}

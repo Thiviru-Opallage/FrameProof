@@ -20,6 +20,7 @@ for (const variant of ["reference", "candidate"] as const) {
     await page.goto(route("filter-panel", variant));
     await page.getByRole("button", { name: /Filters/ }).focus();
     await page.keyboard.press("Enter");
+    await expect(page.locator(".filter-drawer")).toHaveCSS("animation-name", "none");
     await page.getByRole("radio", { name: /Editorial/ }).focus();
     await page.keyboard.press("Space");
     await page.getByRole("button", { name: /Show results/ }).focus();
