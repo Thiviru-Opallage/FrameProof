@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T16:24:23.172Z",
+  "generatedAt": "2026-12-06T16:33:26.895Z",
   "runs": [
     {
       "taskId": "filter-panel",
       "fixtureId": "filter-panel-reference-v1",
       "candidate": "reference",
-      "gitCommit": "b716d0b",
+      "gitCommit": "92861be",
       "browser": "Chromium",
       "viewports": [
         {
@@ -40,7 +40,7 @@
           "criterionId": "filter-visual",
           "status": "manual",
           "evidence": "Review the desktop and mobile captures",
-          "screenshot": "/artifacts/v1/screenshots/filter-panel-reference-desktop.png"
+          "screenshot": "/evidence/v1/screenshots/filter-panel-reference-desktop.png"
         }
       ]
     },
@@ -48,7 +48,7 @@
       "taskId": "filter-panel",
       "fixtureId": "filter-panel-candidate-v1",
       "candidate": "candidate",
-      "gitCommit": "b716d0b",
+      "gitCommit": "92861be",
       "browser": "Chromium",
       "viewports": [
         {
@@ -82,7 +82,7 @@
           "criterionId": "filter-visual",
           "status": "manual",
           "evidence": "Review the desktop and mobile captures",
-          "screenshot": "/artifacts/v1/screenshots/filter-panel-candidate-desktop.png"
+          "screenshot": "/evidence/v1/screenshots/filter-panel-candidate-desktop.png"
         }
       ]
     },
@@ -90,7 +90,7 @@
       "taskId": "accessible-modal",
       "fixtureId": "accessible-modal-reference-v1",
       "candidate": "reference",
-      "gitCommit": "b716d0b",
+      "gitCommit": "92861be",
       "browser": "Chromium",
       "viewports": [
         {
@@ -124,7 +124,7 @@
           "criterionId": "modal-visual",
           "status": "manual",
           "evidence": "Review the desktop and mobile captures",
-          "screenshot": "/artifacts/v1/screenshots/accessible-modal-reference-desktop.png"
+          "screenshot": "/evidence/v1/screenshots/accessible-modal-reference-desktop.png"
         }
       ]
     },
@@ -132,7 +132,7 @@
       "taskId": "accessible-modal",
       "fixtureId": "accessible-modal-candidate-v1",
       "candidate": "candidate",
-      "gitCommit": "b716d0b",
+      "gitCommit": "92861be",
       "browser": "Chromium",
       "viewports": [
         {
@@ -166,7 +166,7 @@
           "criterionId": "modal-visual",
           "status": "manual",
           "evidence": "Review the desktop and mobile captures",
-          "screenshot": "/artifacts/v1/screenshots/accessible-modal-candidate-desktop.png"
+          "screenshot": "/evidence/v1/screenshots/accessible-modal-candidate-desktop.png"
         }
       ]
     },
@@ -174,7 +174,7 @@
       "taskId": "svg-canvas",
       "fixtureId": "svg-canvas-reference-v1",
       "candidate": "reference",
-      "gitCommit": "b716d0b",
+      "gitCommit": "92861be",
       "browser": "Chromium",
       "viewports": [
         {
@@ -208,7 +208,7 @@
           "criterionId": "svg-visual",
           "status": "manual",
           "evidence": "Review the desktop and mobile captures",
-          "screenshot": "/artifacts/v1/screenshots/svg-canvas-reference-desktop.png"
+          "screenshot": "/evidence/v1/screenshots/svg-canvas-reference-desktop.png"
         }
       ]
     },
@@ -216,7 +216,7 @@
       "taskId": "svg-canvas",
       "fixtureId": "svg-canvas-candidate-v1",
       "candidate": "candidate",
-      "gitCommit": "b716d0b",
+      "gitCommit": "92861be",
       "browser": "Chromium",
       "viewports": [
         {
@@ -250,7 +250,7 @@
           "criterionId": "svg-visual",
           "status": "manual",
           "evidence": "Review the desktop and mobile captures",
-          "screenshot": "/artifacts/v1/screenshots/svg-canvas-candidate-desktop.png"
+          "screenshot": "/evidence/v1/screenshots/svg-canvas-candidate-desktop.png"
         }
       ]
     }

@@ -9,13 +9,42 @@
       "mockup": "/mockups/filter-panel.svg",
       "referenceFixtureId": "filter-panel-reference-v1",
       "candidateFixtureId": "filter-panel-candidate-v1",
-      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }, { "name": "mobile", "width": 390, "height": 844 }],
-      "workflow": ["Open filters on mobile", "Choose a category using the keyboard", "Apply the filter", "Close the drawer and continue from the trigger"],
+      "viewports": [
+        { "name": "desktop", "width": 1440, "height": 900 },
+        { "name": "mobile", "width": 390, "height": 844 }
+      ],
+      "workflow": [
+        "Open filters on mobile",
+        "Choose a category using the keyboard",
+        "Apply the filter",
+        "Close the drawer and continue from the trigger"
+      ],
       "criteria": [
-        { "id": "filter-mobile-drawer", "label": "Opens as a drawer at mobile width", "kind": "behavior" },
-        { "id": "filter-keyboard-apply", "label": "A keyboard user can apply a filter", "kind": "behavior" },
-        { "id": "filter-focus-return", "label": "Closing returns focus to the trigger", "kind": "behavior" },
-        { "id": "filter-visual", "label": "Desktop and mobile captures match the intended layout", "kind": "visual", "manual": true }
+        {
+          "id": "filter-mobile-drawer",
+          "label": "Opens as a drawer at mobile width",
+          "kind": "behavior",
+          "candidateExpected": "pass"
+        },
+        {
+          "id": "filter-keyboard-apply",
+          "label": "A keyboard user can apply a filter",
+          "kind": "behavior",
+          "candidateExpected": "pass"
+        },
+        {
+          "id": "filter-focus-return",
+          "label": "Closing returns focus to the trigger",
+          "kind": "behavior",
+          "candidateExpected": "fail"
+        },
+        {
+          "id": "filter-visual",
+          "label": "Desktop and mobile captures match the intended layout",
+          "kind": "visual",
+          "manual": true,
+          "candidateExpected": "manual"
+        }
       ]
     },
     {
@@ -26,13 +55,42 @@
       "mockup": "/mockups/accessible-modal.svg",
       "referenceFixtureId": "accessible-modal-reference-v1",
       "candidateFixtureId": "accessible-modal-candidate-v1",
-      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }, { "name": "mobile", "width": 390, "height": 844 }],
-      "workflow": ["Open the dialog", "Navigate the actions by keyboard", "Dismiss with Escape", "Continue from the launch button"],
+      "viewports": [
+        { "name": "desktop", "width": 1440, "height": 900 },
+        { "name": "mobile", "width": 390, "height": 844 }
+      ],
+      "workflow": [
+        "Open the dialog",
+        "Navigate the actions by keyboard",
+        "Dismiss with Escape",
+        "Continue from the launch button"
+      ],
       "criteria": [
-        { "id": "modal-dialog-role", "label": "Dialog has a name and modal semantics", "kind": "behavior" },
-        { "id": "modal-escape", "label": "Escape closes the dialog", "kind": "behavior" },
-        { "id": "modal-focus-return", "label": "Dismissal restores focus", "kind": "behavior" },
-        { "id": "modal-visual", "label": "Desktop and mobile captures match the intended layout", "kind": "visual", "manual": true }
+        {
+          "id": "modal-dialog-role",
+          "label": "Dialog has a name and modal semantics",
+          "kind": "behavior",
+          "candidateExpected": "fail"
+        },
+        {
+          "id": "modal-escape",
+          "label": "Escape closes the dialog",
+          "kind": "behavior",
+          "candidateExpected": "fail"
+        },
+        {
+          "id": "modal-focus-return",
+          "label": "Dismissal restores focus",
+          "kind": "behavior",
+          "candidateExpected": "pass"
+        },
+        {
+          "id": "modal-visual",
+          "label": "Desktop and mobile captures match the intended layout",
+          "kind": "visual",
+          "manual": true,
+          "candidateExpected": "manual"
+        }
       ]
     },
     {
@@ -43,13 +101,42 @@
       "mockup": "/mockups/svg-canvas.svg",
       "referenceFixtureId": "svg-canvas-reference-v1",
       "candidateFixtureId": "svg-canvas-candidate-v1",
-      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }, { "name": "mobile", "width": 390, "height": 844 }],
-      "workflow": ["Select the blue item", "Move it using arrow keys", "Confirm its new position", "Try pointer dragging"],
+      "viewports": [
+        { "name": "desktop", "width": 1440, "height": 900 },
+        { "name": "mobile", "width": 390, "height": 844 }
+      ],
+      "workflow": [
+        "Select the blue item",
+        "Move it using arrow keys",
+        "Confirm its new position",
+        "Try pointer dragging"
+      ],
       "criteria": [
-        { "id": "svg-select", "label": "The SVG item is selectable", "kind": "behavior" },
-        { "id": "svg-keyboard-move", "label": "Arrow keys move the selected item", "kind": "behavior" },
-        { "id": "svg-pointer-move", "label": "Pointer dragging moves the item", "kind": "behavior" },
-        { "id": "svg-visual", "label": "Desktop and mobile captures match the intended layout", "kind": "visual", "manual": true }
+        {
+          "id": "svg-select",
+          "label": "The SVG item is selectable",
+          "kind": "behavior",
+          "candidateExpected": "pass"
+        },
+        {
+          "id": "svg-keyboard-move",
+          "label": "Arrow keys move the selected item",
+          "kind": "behavior",
+          "candidateExpected": "fail"
+        },
+        {
+          "id": "svg-pointer-move",
+          "label": "Pointer dragging moves the item",
+          "kind": "behavior",
+          "candidateExpected": "fail"
+        },
+        {
+          "id": "svg-visual",
+          "label": "Desktop and mobile captures match the intended layout",
+          "kind": "visual",
+          "manual": true,
+          "candidateExpected": "manual"
+        }
       ]
     }
   ]

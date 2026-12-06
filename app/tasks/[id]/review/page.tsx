@@ -9,5 +9,9 @@ export default async function Review({ params }: { params: Promise<{ id: string 
   const { id } = await params;
   const task = getTask(id);
   if (!task) notFound();
-  return <AppShell title="Review" section={task.title}><ReviewClient task={task} report={getReport()} /></AppShell>;
+  return (
+    <AppShell title="Review" section={task.title}>
+      <ReviewClient task={task} report={getReport()} />
+    </AppShell>
+  );
 }

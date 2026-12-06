@@ -4,3 +4,9 @@ playwright-report/
 test-results/
 .DS_Store
 *.tsbuildinfo
+next-env.d.ts
+public/artifacts/
+.env*
+!.env.example
+.vercel/
+coverage/

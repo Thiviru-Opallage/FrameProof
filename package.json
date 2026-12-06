@@ -7,7 +7,13 @@
     "build": "next build",
     "start": "next start",
     "check": "playwright test",
-    "demo": "playwright test && next dev"
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "validate:fixtures": "node scripts/validate-fixtures.mjs",
+    "validate:report": "node scripts/validate-report.mjs",
+    "verify": "npm run validate:fixtures && npm run lint && npm run format:check && npm run typecheck && npm run build && npm run check && npm run validate:report"
   },
   "dependencies": {
     "@fontsource/dm-sans": "5.3.1",
@@ -22,6 +28,9 @@
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.0",
+    "prettier": "3.10.2",
     "typescript": "^5.9.0"
   }
 }

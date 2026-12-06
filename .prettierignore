@@ -1,0 +1,10 @@
+node_modules/
+.next/
+public/artifacts/
+public/evidence/
+public/mockups/
+playwright-report/
+test-results/
+package-lock.json
+next-env.d.ts
+AGENTS.md

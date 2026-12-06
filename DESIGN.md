@@ -4,16 +4,16 @@ FrameProof is an operating tool for reviewers. Its interface borrows from an edi
 
 ## Tokens
 
-| Role | Value | Use |
-| --- | --- | --- |
-| Page | `#f7f8f4` | Workbench background |
-| Surface | `#ffffff` | Evidence panels |
-| Ink | `#20241f` | Primary text |
-| Muted | `#73796f` | Supporting text |
-| Line | `#e1e4dc` | Dividers |
-| Accent | `#315b45` | Primary action and selection |
-| Pass | `#2f7251` | Verified behavior |
-| Fail | `#b25545` | Reproduced defect |
+| Role    | Value     | Use                          |
+| ------- | --------- | ---------------------------- |
+| Page    | `#f7f8f4` | Workbench background         |
+| Surface | `#ffffff` | Evidence panels              |
+| Ink     | `#20241f` | Primary text                 |
+| Muted   | `#73796f` | Supporting text              |
+| Line    | `#e1e4dc` | Dividers                     |
+| Accent  | `#315b45` | Primary action and selection |
+| Pass    | `#2f7251` | Verified behavior            |
+| Fail    | `#b25545` | Reproduced defect            |
 
 Interface type uses locally bundled DM Sans, with Manrope for headings, for stable captures across the owned Chromium runner. Labels and body copy remain sentence case. Monospace is reserved for fixture IDs, commits, coordinates, and run metadata.
 
