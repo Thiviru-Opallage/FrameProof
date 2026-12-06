@@ -96,7 +96,7 @@ for (const task of tasks) for (const variant of ["reference", "candidate"] as co
       if (task.id === "filter-panel") await page.getByRole("button", { name: /Filters/ }).click();
       if (task.id === "accessible-modal") await page.getByRole("button", { name: "Request review" }).click();
       if (task.id === "svg-canvas") await page.getByRole("button", { name: "Blue shape" }).click();
-      await page.screenshot({ path: path.join(screenshotDir, `${task.id}-${variant}-${viewport.name}.png`), fullPage: true, animations: "disabled" });
+      await page.screenshot({ path: path.join(screenshotDir, `${task.id}-${variant}-${viewport.name}.png`), fullPage: false, animations: "disabled" });
     }
   });
 }
