@@ -20,7 +20,7 @@ The command installs locked dependencies and Chromium, runs the checks, and writ
 | Keyboard-accessible modal | Named dialog, Escape dismissal, focus return | Missing dialog name and Escape dismissal |
 | SVG selection and move | Selection, arrow-key movement, pointer drag | Keyboard and pointer movement are ignored |
 
-The visual criterion for each task is reviewed by a human from fixed desktop (1440 × 900) and mobile (390 × 844) captures. Behavior rules are decided by Playwright interaction checks, not pixels. The runner fixes Chromium, locale, timezone, scale factor, light theme, reduced motion, viewport and fixture data. Fixture typography uses system Arial to avoid network font changes.
+The visual criterion for each task is reviewed by a human from fixed desktop (1440 × 900) and mobile (390 × 844) captures. Behavior rules are decided by Playwright interaction checks, not pixels. The runner fixes Chromium, locale, timezone, scale factor, light theme, reduced motion, viewport and fixture data. Fixture typography uses locally bundled fonts to avoid network font changes.
 
 Task definitions live in `fixtures/v1/tasks.json`. Fixture routes accept only the three task IDs and the `reference` or `candidate` variant. The report records each fixture ID, Git commit, criterion result and screenshot path. Human review notes are saved locally in the browser and are separate from automated evidence.
 

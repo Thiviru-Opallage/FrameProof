@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "product": "FrameProof",
+  "mode": "operate",
+  "world": "editorial proof sheet",
+  "tokens": {
+    "page": "#f7f8f4",
+    "surface": "#ffffff",
+    "ink": "#20241f",
+    "muted": "#73796f",
+    "line": "#e1e4dc",
+    "accent": "#315b45",
+    "pass": "#2f7251",
+    "fail": "#b25545"
+  }
+}
